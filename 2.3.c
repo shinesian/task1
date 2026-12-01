@@ -7,7 +7,7 @@
  * @param x исходное число
  * @return результат возведения в степень
  */
-double s(double x);
+double s(const double x);
 
 /**
  * @brief считывает и проверяет одно действительное число
@@ -35,21 +35,19 @@ int main()
     return 0;
 }
 
-double s(double x)
+double s(const double x)
 {
     if (x >= 0)
     {
         return pow(x, 2);
     }
-    else
-    {
-        return pow(x, 4);
-    }
+
+    return pow(x, 4);
 }
 
 double getDouble()
 {
-    double x;
+    double x = 0.0;
     if (scanf("%lf", &x) != 1)
     {
         printf("Error\n");
