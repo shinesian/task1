@@ -45,7 +45,7 @@ double Y(const double x, const double a)
 
 double getDouble()
 {
-    double x;
+    double x = 0.0;
     if (scanf("%lf", &x) != 1)
     {
         printf("Error\n");
