@@ -37,10 +37,7 @@ double Y(const double x, const double a)
     {
         return a * pow(x, 2) + 4;
     }
-    else
-    {
-        return (a + 4 * x) * sqrt(pow(x, 2 * a));
-    }
+    return (a + 4 * x) * sqrt(pow(x, 2 * a));
 }
 
 double getDouble()
