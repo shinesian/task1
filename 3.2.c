@@ -38,9 +38,9 @@ int main()
 double sum_calculate(const int n)
 {
     double sum = 0.0;
-    double element = -1.0;
+    double element = 1.0;
 
-    for (int k = 1; k <= n; k++)
+    for (int k = 0; k < n; k++)
     {
         sum += element;
         element = -element / (k + 1.0);
