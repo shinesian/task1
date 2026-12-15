@@ -1,30 +1,30 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-/
+/**
  * @brief Считывает целое число с клавиатуры
  * @return Считанное значение
  */
-int getInt();
+int getInt(void);
 
-/
+/**
  * @brief Проверяет, что n - положительное число
  * @param n - количество членов ряда
  */
 void checkN(const int n);
 
-/
+/**
  * @brief Считает сумму первых n членов последовательности
  * @param n - количество членов ряда
  * @return Рассчитанная сумма
  */
 double sum_calculate(const int n);
 
-/
+/**
  * @brief Точка входа в программу
  * @return 0, если программа выполнена корректно, иначе не 0
  */
-int main()
+int main(void)
 {
     printf("Введите n - количество членов ряда:\n");
     int n = getInt();
@@ -48,7 +48,7 @@ double sum_calculate(const int n)
     return sum;
 }
 
-int getInt()
+int getInt(void)
 {
     int n = 0;
     if (scanf("%d", &n) != 1)
