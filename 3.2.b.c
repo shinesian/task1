@@ -2,30 +2,30 @@
 #include <stdlib.h>
 #include <math.h>
 
-/
+/**
  * @brief Считывает вещественное число с клавиатуры
  * @return Считанное значение
  */
-double getDouble();
+double getDouble(void);
 
-/
+/**
  * @brief Проверяет, что e - положительное число
  * @param e - заданное число
  */
 void checkE(const double e);
 
-/
+/**
  * @brief Считает сумму членов, модуль которых не меньше e
  * @param e - заданное число
  * @return Рассчитанная сумма
  */
 double sum_calculate(const double e);
 
-/
+/**
  * @brief Точка входа в программу
  * @return 0, если программа выполнена корректно, иначе не 0
  */
-int main()
+int main(void)
 {
     printf("Введите e - заданное число:\n");
     double e = getDouble();
@@ -51,7 +51,7 @@ double sum_calculate(const double e)
     return sum;
 }
 
-double getDouble()
+double getDouble(void)
 {
     double e = 0.0;
     if (scanf("%lf", &e) != 1)
